@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/SHMEHTA/new-carvelo-demo/language-masters/en:/",
+    "/content/SHMEHTA/new-carvelo-demo/language-masters/en/:/en/",
+    "/content/SHMEHTA/new-carvelo-demo/configuration:/.helix/config.json",
+    "/content/SHMEHTA/new-carvelo-demo/metadata:/metadata.json",
+    "/content/SHMEHTA/new-carvelo-demo/redirects:/redirects.json",
+    "/content/SHMEHTA/new-carvelo-demo/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/SHMEHTA/new-carvelo-demo/",
+    "/content/dam/SHMEHTA/new-carvelo-demo/"
   ]
 }
